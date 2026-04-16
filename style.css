@@ -1,0 +1,127 @@
+h1 {
+  font-size: 40px;
+  color: green;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 10px;
+}
+
+body {
+  background-color: #696969;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 300px; /* 写真の高さ */
+  background-image: url("images/cafe.jpg"); /* ←好きな写真に変更 */
+  background-size: cover;
+  background-position: center;
+}
+
+/* 写真の上に薄い黒フィルター */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.55); /* 透明度30%の黒 */
+}
+
+/* エモい文字 */
+.hero-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  font-style: italic;
+  font-weight: 300;
+  z-index: 2;
+}
+
+
+.accordion {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.accordion-title {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 15px;
+  text-align: left;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  font-weight: 300;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: background-color 0.3s;
+}
+
+.accordion-title:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 0 15px;
+  border-radius: 6px;
+  transition: max-height 0.4s ease;
+}
+
+
+.insta-link {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 300;
+  transition: 0.3s;
+}
+
+.insta-link:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+
+@media (max-width: 600px) {
+
+  /* ヒーロー画像の高さを少し低くする */
+  .hero {
+    height: 200px;
+  }
+
+  /* キャッチコピーを少し小さく */
+  .hero-text {
+    font-size: 20px;
+    left: 10px;
+    bottom: 10px;
+  }
+
+  /* アコーディオンの文字サイズを調整 */
+  .accordion-title {
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  .accordion-content {
+    font-size: 16px;
+  }
+}
+
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>神戸美味カフェ</h1>
+
+<div class="hero">
+  <div class="hero-text">
+    こだわりの珈琲と、静かな時間を。
+  </div>
+</div>
+
+<div class="accordion">
+  <div class="accordion-item">
+    <button class="accordion-title">コンセプト</button>
+    <div class="accordion-content">
+      <p>神戸美味カフェでのひとときが</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-title">メニュー</button>
+    <div class="accordion-content">
+      <p>ここにメニューの説明を書く</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-title">アクセス</button>
+    <div class="accordion-content">
+      <p>ここにアクセス情報を書く</p>
+    </div>
+  </div>
+  <div class="accordion-item">
+  <button class="accordion-title">お問い合わせ</button>
+  <div class="accordion-content">
+    <p>ご質問やご予約は以下よりお気軽にどうぞ。</p>
+    <p>メール：info@bimicafe.jp</p>
+    <p>電話：078-123-4567</p>
+    <p><a href="bimicafe.html" class="insta-link">Instagramはこちら</a></p>
+
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<script>
+  const items = document.querySelectorAll('.accordion-title');
+
+  items.forEach(item => {
+    item.addEventListener('click', () => {
+      const content = item.nextElementSibling;
+
+      if (content.style.maxHeight) {
+        content.style.maxHeight = null;
+      } else {
+        content.style.maxHeight = content.scrollHeight + "px";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
